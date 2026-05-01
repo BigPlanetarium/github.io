@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watch Live - Big Planetarium</title>
+    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="icon" type="image/x-icon" href="/media/favicon.ico">
+</head>
+<body>
+    <!-- header -->
+    <h1 class="visually-hidden">Big Planetarium</h1>
+    <img id="logo" src="/media/Big_Planetarium_logo_design-removebg-preview.png" alt="Big Planetarium Logo">
+
+     <!-- background music -->
+
+    <audio id="bg-music" src="https://res.cloudinary.com/dgp83hwn2/video/upload/v1777654102/palace_tegucj.mp3" autoplay loop>Your browser does not support HTML audio.</audio>
+
+    <!-- navigation bar -->
+
+    <div class="menu-cont">
+        <button class="menu-toggle" aria-label="Open Menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="menu" id="menu">
+            <a href="/index.html">Home</a>
+            <a href="/assets/solar.html">The Solar System</a>
+            <a href="/assets/live.html">Live</a>
+            <a href="/assets/newsletter.html">Newsletter</a>
+        </nav>
+    </div>
+
+    <!-- top left -->
+
+    <div class="top-left-ui">
+        <div class="status"><a id="stat" href="/assets/live.html">LIVE: MILKY WAY</a></div>
+        <div class="planet-icon"></div>
+        <div class="coords">
+            X: 27.3 • Y: -14.8<br>
+            SECTOR: MW-01
+        </div>
+    </div>
+
+    <!-- livestream -->
+
+    <div class="live">
+        <h1 id="liveh2">Watch the Universe Live!</h1>
+        <iframe
+        id="liveplayer" 
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/sWasdbDVNvc?autoplay=1&mute=1"
+        title="YouTube video player"
+        frameborder="0"
+        allow="autoplay; encrypted-media"
+        allowfullscreen>
+        </iframe>
+        <p id="livep">Ever wondered what's happening in space right now? This live NASA stream lets you peek into the action from the International Space Station (ISS)! From astronauts floating in zero gravity to jaw-dropping views of Earth from orbit! Sit back, relax, and enjoy the coolest livestream you'll ever watch.</p>
+        <h5 style="color: #FDEB9B; font-size: medium; text-shadow: 5px 5px 5px #070F2B;">&copy; NASA</h5>
+    </div>
+
+    <!-- contact us -->
+
+    <footer class="footer">
+        <div class="footer-cont">
+            <div class="footer-about">
+                <img src="/media/biglogo.png" alt="Logo" class="footer-logo">
+                <h3>Big Planetarium</h3>
+                <p>Big Planetarium is a Bristol-based organisation that brings space to life through fun, educational experiences for people of all ages.</p>
+            </div>
+            <div class="contacts">
+                <a href="#"><span class="mainfooter">Phone Number </span><br/>070 3444 7461</a>
+                <a href="#"><span class="mainfooter">Email </span><br/>information@bigplanetarium.uk</a>
+                <a href="#"><span class="mainfooter">Location </span><br/>1 Anchor Rd, Bristol BS1 5HL</a>
+                <a href="#"><span class="mainfooter">Working Hours </span><br/>9AM to 5PM</a>
+            </div>
+
+            <p class="bottom">&copy; 2026 Big Planetarium | Privacy Policy </p>
+
+        </div>
+    </footer>
+
+            <!-- background -->
+
+    <div class="outer" aria-hidden="true">
+        <div class="inner" aria-hidden="true">
+            <div class="innest" aria-hidden="true"></div> <!-- background gradient -->
+        </div>
+    </div>
+
+    <script src="/assets/script.js"></script>
+</body>
+</html>

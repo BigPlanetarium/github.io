@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Newsletter - Big Planetarium</title>
+    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="icon" type="image/x-icon" href="/media/favicon.ico">
+</head>
+<body>
+    <!-- header -->
+    <h1 class="visually-hidden">Big Planetarium</h1>
+    <img id="logo" src="/media/Big_Planetarium_logo_design-removebg-preview.png" alt="Big Planetarium Logo">
+
+    <!-- background music -->
+
+    <audio id="bg-music" src="https://res.cloudinary.com/dgp83hwn2/video/upload/v1777654102/palace_tegucj.mp3" autoplay loop>Your browser does not support HTML audio.</audio>
+
+    <!-- navigation bar -->
+
+    <div class="menu-cont">
+        <button class="menu-toggle" aria-label="Open Menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="menu" id="menu">
+            <a href="/index.html">Home</a>
+            <a href="/assets/solar.html">The Solar System</a>
+            <a href="/assets/live.html">Live</a>
+            <a href="/assets/newsletter.html">Newsletter</a>
+        </nav>
+    </div>
+
+    <!-- top left -->
+
+    <div class="top-left-ui">
+        <div class="status"><a id="stat" href="/assets/live.html">LIVE: MILKY WAY</a></div>
+        <div class="planet-icon"></div>
+        <div class="coords">
+            X: 27.3 • Y: -14.8<br>
+            SECTOR: MW-01
+        </div>
+    </div>
+
+    <!-- News -->
+
+    <section class="news-section" aria-labelledby="news-title">
+        <h2 id="news-title" style="color: white;">Latest News</h2>
+
+        <div class="news-grid">
+            <article class="news-card breaking">
+                <span class="badge" style="color: red; font-size: 20px;">BREAKING</span>
+                <h3>New Exoplanet Shows Signs of Water Vapour</h3>
+                <p>Astronomers have detected water vapour in the atmosphere of a distant exoplanet using advanced space telescopes. This discovery brings scientists closer to understanding which planets might support life beyond Earth.</p>
+                <button onclick="openExo()">Read More about Exoplanet Discovery</button>
+            </article>
+
+            <article class="news-card">
+                <h3>Big Planetarium Launches Interactive Galaxy Tour</h3>
+                <p>Big Planetarium has introduced a brand-new interactive Milky Way experience. Visitors can now explore planets, stars, and constellations through immersive visuals designed for all ages and abilities.</p>
+                <button onclick="openTour()">Read More about Tours</button>
+            </article>
+
+            <article class="news-card">
+                <h3>Milky Way Visibility Peaks This Month</h3>
+                <p>Clear night skies this month mean better visibility of the Milky Way galaxy. Stargazers are encouraged to head to low-light areas to experience one of the brightest views of our galaxy this year.</p>
+                <button onclick="openMWV()">Read More about Milky Way Visibility</button>
+            </article>
+
+            <article class="news-card">
+                <h3>Free School Workshops Announched</h3>
+                <p>Big Planetarium is now offering free workshops for schools, focusing on making space science fun and accessible. Sessions include hands-on activities and simplified explanations to help students of all backgrounds enjoy learning about space.</p>
+                <button onclick="openWorkshops()">Read More about School Workshops</button>
+            </article>
+        </div>
+    </section>
+
+    <section class="subscribe-section" aria-labelledby="subscribe-title">
+        <h2 id="subscribe-title">Stay Updated</h2>
+
+        <p>Get the latest space updates directly in your inbox!</p>
+
+        <form class="subscribe-form" id="subscribeForm">
+            <label for="email">Enter your Email Address</label>
+            <input type="email" id="email" placeholder="you@example.com" required>
+
+            <button type="submit">Subscribe</button>
+        </form>
+    </section>
+
+    <!-- contact us -->
+
+    <footer class="footer">
+        <div class="footer-cont">
+            <div class="footer-about">
+                <img src="/media/biglogo.png" alt="Logo" class="footer-logo">
+                <h3>Big Planetarium</h3>
+                <p>Big Planetarium is a Bristol-based organisation that brings space to life through fun, educational experiences for people of all ages.</p>
+            </div>
+            <div class="contacts">
+                <a href="#"><span class="mainfooter">Phone Number </span><br/>070 3444 7461</a>
+                <a href="#"><span class="mainfooter">Email </span><br/>information@bigplanetarium.uk</a>
+                <a href="#"><span class="mainfooter">Location </span><br/>1 Anchor Rd, Bristol BS1 5HL</a>
+                <a href="#"><span class="mainfooter">Working Hours </span><br/>9AM to 5PM</a>
+            </div>
+
+            <p class="bottom">&copy; 2026 Big Planetarium | Privacy Policy </p>
+
+        </div>
+    </footer>
+
+
+    <!-- background -->
+
+    <div class="outer" aria-hidden="true">
+        <div class="inner" aria-hidden="true">
+            <div class="innest" aria-hidden="true"></div> <!-- background gradient -->
+        </div>
+    </div>
+
+    <script src="/assets/script.js"></script>
+</body>
+</html>

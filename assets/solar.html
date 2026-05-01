@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Solar System - Big Planetarium</title>
+    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="icon" type="image/x-icon" href="/media/favicon.ico">
+</head>
+<body>
+    <!-- header -->
+    <h1 class="visually-hidden">Big Planetarium</h1>
+    <img id="logo" src="/media/Big_Planetarium_logo_design-removebg-preview.png" alt="Big Planetarium Logo">
+
+    <!-- navigation bar -->
+
+    <div class="menu-cont">
+        <button class="menu-toggle" aria-label="Open Menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="menu" id="menu">
+            <a href="/index.html">Home</a>
+            <a href="/assets/solar.html">The Solar System</a>
+            <a href="/assets/live.html">Live</a>
+            <a href="/assets/newsletter.html">Newsletter</a>
+        </nav>
+    </div>
+
+    <!-- top left -->
+
+    <div class="top-left-ui">
+        <div class="status"><a id="stat" href="/assets/live.html">LIVE: MILKY WAY</a></div>
+        <div class="planet-icon"></div>
+        <div class="coords">
+            X: 27.3 • Y: -14.8<br>
+            SECTOR: MW-01
+        </div>
+    </div>
+
+    <!-- solar system -->
+
+    <h2 id="solarh2">Click on the Planets to Learn About (and Listen To) Them!</h2>
+    <div class="solar-system">
+
+            <img src="/media/sun.png" alt="An image of the Sun." class="sun" data-planet="sun">
+
+            <img src="/media/mercury.png" alt="An image of Mercury." class="small-planet" data-planet="mercury">
+            <img src="/media/venus.png" alt="An image of Venus." class="small-planet" data-planet="venus">
+            <img src="/media/earth.png" alt="An image of the Earth." class="planet" data-planet="earth">
+            <img src="/media/moon.png" alt="An image of the Moon." class="small-planet" data-planet="moon">   <!-- "data-planet" is a custom HTML attribute,  it tells Javascript and CSS that that element represents something, i.e the Moon. Using data-* is cleaner, for identity, and made specificically for storing data, unlike classes which are for styling. -->
+            <img src="/media/mars.png" alt="An image of Mars." class="small-planet" data-planet="mars">
+            <img src="/media/jupiter.png" alt="An image of Jupiter." class="planet" data-planet="jupiter">
+            <img src="/media/saturn.png" alt="An image of Saturn." class="planet" data-planet="saturn">
+            <img src="/media/uranus.png" alt="An image of Uranus." class="planet" data-planet="uranus">
+            <img src="/media/neptune.png" alt="An image of Neptune." class="planet" data-planet="neptune">
+
+    </div>
+
+    <div class="planet-card" id="planetCard">
+        <button id="closeCard">✕</button>
+        <h2 id="planetName"></h2>
+        <p id="planetInfo"></p>
+    </div>
+
+    <audio id="planetAudio"></audio>
+
+    <!-- contact us -->
+
+    <footer class="footer">
+        <div class="footer-cont">
+            <div class="footer-about">
+                <img src="/media/biglogo.png" alt="Logo" class="footer-logo">
+                <h3>Big Planetarium</h3>
+                <p>Big Planetarium is a Bristol-based organisation that brings space to life through fun, educational experiences for people of all ages.</p>
+            </div>
+            <div class="contacts">
+                <a href="#"><span class="mainfooter">Phone Number </span><br/>070 3444 7461</a>
+                <a href="#"><span class="mainfooter">Email </span><br/>information@bigplanetarium.uk</a>
+                <a href="#"><span class="mainfooter">Location </span><br/>1 Anchor Rd, Bristol BS1 5HL</a>
+                <a href="#"><span class="mainfooter">Working Hours </span><br/>9AM to 5PM</a>
+            </div>
+
+            <p class="bottom">&copy; 2026 Big Planetarium | Privacy Policy </p>
+
+        </div>
+    </footer>
+
+
+        <!-- background -->
+
+    <div class="outer" aria-hidden="true">
+        <div class="inner" aria-hidden="true">
+            <div class="innest" aria-hidden="true"></div> <!-- background gradient -->
+        </div>
+    </div>
+
+    <script src="/assets/script.js"></script>
+</body>
+</html>

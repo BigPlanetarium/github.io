@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Big Planetarium</title>
+    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="icon" type="image/x-icon" href="/media/favicon.ico">
+</head>
+<body>
+    <!-- background music -->
+
+    <audio id="bg-music" src="https://res.cloudinary.com/dgp83hwn2/video/upload/v1777654102/palace_tegucj.mp3" autoplay loop>Your browser does not support HTML audio.</audio>
+
+    <!-- header -->
+    <h1 class="visually-hidden">Big Planetarium</h1>
+    <img id="logo" src="/media/Big_Planetarium_logo_design-removebg-preview.png" alt="Big Planetarium Logo">
+
+    <!-- navigation bar -->
+
+    <div class="menu-cont">
+        <button class="menu-toggle" aria-label="Open Menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="menu" id="menu">
+            <a href="/index.html">Home</a>
+            <a href="/assets/solar.html">The Solar System</a>
+            <a href="/assets/live.html">Live</a>
+            <a href="/assets/newsletter.html">Newsletter</a>
+        </nav>
+    </div>
+
+    <!-- top left -->
+
+    <div class="top-left-ui">
+        <div class="status"><a id="stat" href="/assets/live.html">LIVE: MILKY WAY</a></div>
+        <div class="planet-icon"></div>
+        <div class="coords">
+            X: 27.3 • Y: -14.8<br>
+            SECTOR: MW-01
+        </div>
+    </div>
+
+    <!-- about -->
+
+    <div class="about-container" role="main" aria-label="About The Milky Way">
+        <div class="about-text">
+            <p class="about"><span class="highlight"> The Milky Way </span>is the galaxy we live in, a huge collection of stars, planets, gas, and dust shaped like a giant spinning pinwheel.</p>
+            <p class="about">Our home galaxy is called the Milky Way. It’s a spiral galaxy with a disk of stars spanning more than 100,000 light-years. Earth is located along one of the galaxy’s spiral arms, about halfway from the center. Our solar system takes about 240 million years to orbit the Milky Way just once.</p>
+            <p class="about">From our perspective on Earth, the Milky Way looks like a faint, milky band of light arcing across the entire sky, which is how it got its name. This feature marks the central disk of our home galaxy seen edge on. The Milky Way sits in a neighborhood with over 50 other galaxies called the Local Group. Its members range in size from dwarf galaxies (smaller galaxies with up to a few billion stars) to Andromeda, our nearest large galactic neighbor.</p>
+            <p class="about"> Just as Earth orbits the sun, the solar system orbits the center of the Milky Way. Despite hurtling through space at speeds of around 515,000mph (828,000kmph) our solar system takes approximately 250 million years to complete a single revolution, according to Interesting Engineering. The last time our planet was in this position, dinosaurs were just emerging and mammals were yet to evolve.</p>
+        </div>
+
+        <section class="slideshow" aria-label="Image Gallery">
+            <div class="slider-wrapper">
+                <div class="slider">
+                    <img src="/media/milkyeye.gif" alt="A colorful digital illustration of an eye, progressing and looping into the central disk of the Milky Way." id="slide-1">
+                    <img src="/media/milkywayg.gif" alt="An image of the Milky Way, rotating with surrounding galaxies." id="slide-2">
+                    <img src="/media/milkyway.jpg" alt="An image of our home galaxy, the Milky Way." id="slide-3">
+                </div>
+                <div class="slider-nav">
+                    <button onclick="goToSlide(0)" aria-label="View Milky Way"></button>
+                    <button onclick="goToSlide(1)" aria-label="View Neighbourhood"></button>
+                    <button onclick="goToSlide(2)" aria-label="View Eye"></button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+        <div class="about-container2" role="main" aria-label="Structure of The Milky Way">
+        <div class="about-text2">
+            <p class="about2">The galaxy we live in, called the Milky Way Galaxy, is a barred spiral galaxy composed of at least 100 billion stars. It is approximately 100,000 light years across and about 1000 light years thick. It has a central bulge that is about 10,000 light years in diameter. Our solar system is about a third of the way towards the edge of the Galaxy from the central bulge. If the Solar System were inside the bulge, at night we would be able to see a million stars as bright as Sirius (the brightest star in our night sky). The night sky would be so bright, that it would not seem much different than day. The Sun and Solar System are within the 1,000 light year thick disk, and we are only about 95 light years from the central plane.</p>
+            <p class="about2">The disk of our galaxy appears blue because it has a large proportion of young, hot O and B main sequence stars. The disk contains gas and dust from which stars can form. The central bulge of our galaxy appears yellow or reddish because it contains many red giants and red super giants, but not the short lived blue O and B stars. This shows that the central bulge does not have active star formation going on. The stars in the disk of the Galaxy are generally younger, population I stars, which orbit the central bulge along paths within the disk. The stars and globular clusters in the halo of our galaxy are very old population II stars. They orbit the Galaxy along paths tilted at random angles to the disk. Many of the single stars in the halo orbit the galaxy at very high speeds, relative to the sun and are called high-velocity stars.</p>
+            <button class="learn" onclick="openNasa()">Learn More</button>
+        </div>
+
+        <section class="slideshow2" aria-label="Image Gallery">
+            <div class="slider-wrapper2">
+                <div class="slider2">
+                    <img src="/media/lilky.gif" alt="An image of our home galaxy, the Milky Way." id="slide-12">
+                    <img src="/media/milkyfibonacci.jpg" alt="An image of the Milky Way and it's correspondance with the Fibonacci Spiral." id="slide-22">
+                    <img src="/media/you.jpg" alt="A chilling image of the location of planet Earth in the Milky Way." id="slide-32">
+                </div>
+                <div class="slider-nav2">
+                    <button onclick="goToSlide2(0)" aria-label="View Milky Way"></button>
+                    <button onclick="goToSlide2(1)" aria-label="View Fibonacci Spiral"></button>
+                    <button onclick="goToSlide2(2)" aria-label="View Location"></button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- whats in the milky way? -->
+
+    <div class="skill">
+        <h1 class="barh1">What's in the Milky Way?</h1>
+        <p class="barp">Our Milky Way consists of a large group of stars, gas, and dust bound together by gravity. They come in a variety of shapes and sizes (Refresh to see the bars fill up!). </p>
+        <li><h3 class="barh3">Stars</h3></li>
+            <span class="bar"><span class="stars"><span class="percent">90%</span></span></span>
+        <li><h3 class="barh3">Gas & Dust</h3></li>
+            <span class="bar"><span class="gasdust"><span class="percent">75%</span></span></span>
+        <li><h3 class="barh3">Dark Matter</h3></li>
+            <span class="bar"><span class="darkmatter"><span class="percent">100%</span></span></span>
+        <li><h3 class="barh3">Planets</h3></li>
+            <span class="bar"><span class="planets"><span class="percent">45%</span></span></span>
+    </div>
+
+    <!-- contact us -->
+
+    <footer class="footer">
+        <div class="footer-cont">
+            <div class="footer-about">
+                <img src="/media/biglogo.png" alt="Logo" class="footer-logo">
+                <h3>Big Planetarium</h3>
+                <p>Big Planetarium is a Bristol-based organisation that brings space to life through fun, educational experiences for people of all ages.</p>
+            </div>
+            <div class="contacts">
+                <a href="#"><span class="mainfooter">Phone Number </span><br/>070 3444 7461</a>
+                <a href="#"><span class="mainfooter">Email </span><br/>information@bigplanetarium.uk</a>
+                <a href="#"><span class="mainfooter">Location </span><br/>1 Anchor Rd, Bristol BS1 5HL</a>
+                <a href="#"><span class="mainfooter">Working Hours </span><br/>9AM to 5PM</a>
+            </div>
+
+            <p class="bottom">&copy; 2026 Big Planetarium | Privacy Policy </p>
+
+        </div>
+    </footer>
+
+    <!-- background -->
+
+    <div class="outer" aria-hidden="true">
+        <div class="inner" aria-hidden="true">
+            <div class="innest" aria-hidden="true"></div> <!-- background gradient -->
+        </div>
+    </div>
+
+    <script src="/assets/script.js"></script>
+</body>
+</html>
